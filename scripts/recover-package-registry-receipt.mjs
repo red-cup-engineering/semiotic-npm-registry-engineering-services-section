@@ -63,7 +63,7 @@ export async function recoverPackageRegistryReceipt({ registryDirectory, registr
   packages.sort((left, right) => left.name.localeCompare(right.name) || versionOrder(left.version, right.version));
   const scopes = [...new Set(packages.map(({ name }) => name.slice(1, name.indexOf("/"))))].sort();
   return {
-    type: "SemioticVoxelPackageRegistryReceipt",
+    type: "PackageRegistryReceipt",
     version: 2,
     registry: base.href,
     packages,

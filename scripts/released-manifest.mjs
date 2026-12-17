@@ -51,7 +51,7 @@ export function releasedManifest(manifest) {
 
   const bindings = localDependencies.size === 0 ? null : coordinatedBindings(manifest, localDependencies);
   let release = manifest;
-  for (const field of ["x-semiotic-voxel", "x-agentic-metro-enterprise"]) {
+  for (const field of ["x-package-capabilities", "x-semiotic-voxel", "x-agentic-metro-enterprise"]) {
     if (field in manifest) {
       if (release === manifest) release = structuredClone(manifest);
       delete release[field];
